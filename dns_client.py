@@ -1,7 +1,7 @@
 import socket
 
 host = "127.0.0.1"
-port = 5053
+port = 5285
 
 while True:
     domain = input("Enter domain name (or exit): ")
