@@ -3,7 +3,7 @@ import socket
 server = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
 
 host = "127.0.0.1"
-port = 5053
+port = 5285
 
 server.bind((host, port))
 server.listen(5)
